@@ -1,7 +1,15 @@
 {
   "source": "manual",
-  "updated_at": "2026-12-10T20:40:00+01:00",
+  "updated_at": "2026-12-12T09:43:00+01:00",
   "posts": [
+    {
+      "id": "x-2130903903797661901",
+      "date": "10 dicembre 2026",
+      "category": "X",
+      "type": "x-embed",
+      "tweet_id": "2130903903797661901",
+      "url": "https://x.com/hirensbootcd/status/2130903903797661901"
+    },
     {
       "id": "x-2131111610496471199",
       "date": "10 dicembre 2026",
