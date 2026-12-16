@@ -1,7 +1,15 @@
 {
   "source": "manual",
-  "updated_at": "2026-12-14T21:37:00+01:00",
+  "updated_at": "2026-12-16T08:43:00+01:00",
   "posts": [
+    {
+      "id": "x-2132957231289180229",
+      "date": "15 dicembre 2026",
+      "category": "X",
+      "type": "x-embed",
+      "tweet_id": "2132957231289180229",
+      "url": "https://x.com/ManCity/status/2132957231289180229"
+    },
     {
       "id": "x-2132556909198836080",
       "date": "14 dicembre 2026",
