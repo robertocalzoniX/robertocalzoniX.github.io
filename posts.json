@@ -1,7 +1,15 @@
 {
   "source": "manual",
-  "updated_at": "2026-12-19T19:09:00+01:00",
+  "updated_at": "2026-12-20T22:43:00+01:00",
   "posts": [
+    {
+      "id": "x-2134765961840578958",
+      "date": "20 dicembre 2026",
+      "category": "X",
+      "type": "x-embed",
+      "tweet_id": "2134765961840578958",
+      "url": "https://x.com/Atalanta_BC/status/2134765961840578958"
+    },
     {
       "id": "x-2134332689142689970",
       "date": "19 dicembre 2026",
