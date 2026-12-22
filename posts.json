@@ -1,7 +1,15 @@
 {
   "source": "manual",
-  "updated_at": "2026-12-22T20:03:00+01:00",
+  "updated_at": "2026-12-22T22:04:00+01:00",
   "posts": [
+    {
+      "id": "x-2135465854426849714",
+      "date": "22 dicembre 2026",
+      "category": "X",
+      "type": "x-embed",
+      "tweet_id": "2135465854426849714",
+      "url": "https://x.com/f_uccheddu/status/2135465854426849714"
+    },
     {
       "id": "x-2135126063386599912",
       "date": "21 dicembre 2026",
