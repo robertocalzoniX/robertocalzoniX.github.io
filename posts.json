@@ -1,7 +1,15 @@
 {
   "source": "manual",
-  "updated_at": "2026-12-22T22:04:00+01:00",
+  "updated_at": "2026-12-25T18:27:00+01:00",
   "posts": [
+    {
+      "id": "x-2136412534110597585",
+      "date": "25 dicembre 2026",
+      "category": "X",
+      "type": "x-embed",
+      "tweet_id": "2136412534110597585",
+      "url": "https://x.com/robertcal75/status/2136412534110597585"
+    },
     {
       "id": "x-2135465854426849714",
       "date": "22 dicembre 2026",
