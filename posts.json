@@ -1,7 +1,15 @@
 {
   "source": "manual",
-  "updated_at": "2026-12-26T23:00:00+01:00",
+  "updated_at": "2026-12-28T21:05:00+01:00",
   "posts": [
+    {
+      "id": "x-2137628118835777733",
+      "date": "28 dicembre 2026",
+      "category": "X",
+      "type": "x-embed",
+      "tweet_id": "2137628118835777733",
+      "url": "https://x.com/annamariamoscar/status/2137628118835777733"
+    },
     {
       "id": "x-2136944803149410480",
       "date": "26 dicembre 2026",
